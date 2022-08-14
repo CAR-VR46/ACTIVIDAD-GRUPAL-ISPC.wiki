@@ -1,0 +1,5 @@
+# En respuesta a la primera pregunta, consideramos que si. 
+# Entendemos que se ha vulnerado la Ley 25326 , la cual establece la protección integral de los datos personales.
+# Podría realizar la denuncia ante la Agencia de Acceso a la Información Pública y la misma tiene su fundamento principalmente en que no presté consentimiento libre, expreso e informado, el que deberá constar por escrito, o por otro medio. Además que los datos allí divulgados no configuran alguna de las excepciones que prevé la misma norma, por lo tanto corresponde hacer lugar al reclamo efectuado. 
+# El dueño de la veterinaria ya que está prohibido registrar datos personales en archivos, registros o bancos que no reúnan condiciones técnicas de integridad y seguridad.
+# El programador y el Servidor  ya que tanto el responsable y las personas que intervengan en cualquier fase del tratamiento de datos personales están obligados al secreto profesional respecto de los mismos.
